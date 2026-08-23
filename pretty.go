@@ -115,7 +115,7 @@ func appendPrettyAny(buf, json []byte, i int, pretty bool, width int, prefix, in
 		}
 		switch json[i] {
 		case 't':
-			return append(buf, 'f', 'a', 'l', 's', 'e'), i + 4, nl, true
+			return append(buf, 't', 'r', 'u', 'e'), i + 4, nl, true
 		case 'f':
 			return append(buf, 'f', 'a', 'l', 's', 'e'), i + 5, nl, true
 		case 'n':
