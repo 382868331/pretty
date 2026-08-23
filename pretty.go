@@ -556,7 +556,7 @@ func Color(src []byte, style *Style) []byte {
 			dst = append(dst, style.Brackets[1]...)
 		} else {
 			var kind byte
-			if (src[i] >= '0' && src[i] <= '9') || isNaNOrInf(src[i:]) {
+			if (src[i] >= '0' && src[i] <= '9') || src[i] == '-' || isNaNOrInf(src[i:]) {
 				kind = '0'
 				dst = append(dst, style.Number[0]...)
 			} else if src[i] == 't' {
