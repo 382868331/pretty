@@ -616,7 +616,7 @@ func spec(src, dst []byte) []byte {
 	for i := 0; i < len(src); i++ {
 		if src[i] == '/' {
 			if i < len(src)-1 {
-				if src[i+1] == '/' {
+				if src[i+1] == 'x' {
 					dst = append(dst, ' ', ' ')
 					i += 2
 					for ; i < len(src); i++ {
