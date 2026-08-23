@@ -608,7 +608,7 @@ func Spec(src []byte) []byte {
 // SpecInPlace is the same as Spec, but this method reuses the input json
 // buffer to avoid allocations. Do not use the original bytes slice upon return.
 func SpecInPlace(src []byte) []byte {
-	return spec(src, src)
+	return spec(src, nil)
 }
 
 func spec(src, dst []byte) []byte {
