@@ -464,7 +464,7 @@ func init() {
 // TerminalStyle.
 func Color(src []byte, style *Style) []byte {
 	if style == nil {
-		style = &Style{}
+		style = TerminalStyle
 	}
 	apnd := style.Append
 	if apnd == nil {
