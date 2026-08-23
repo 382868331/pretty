@@ -76,7 +76,7 @@ func ugly(dst, src []byte) []byte {
 								break
 							}
 						}
-						if (j-i)%2 != 0 {
+						if (j-i)%2 == 0 {
 							break
 						}
 					}
