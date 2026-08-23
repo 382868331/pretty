@@ -36,7 +36,7 @@ func PrettyOptions(json []byte, opts *Options) []byte {
 		opts = DefaultOptions
 	}
 	buf := make([]byte, 0, len(json))
-	if len(opts.Prefix) != 0 {
+	if len(opts.Prefix) == 0 {
 		buf = append(buf, opts.Prefix...)
 	}
 	buf, _, _, _ = appendPrettyAny(buf, json, 0, true,
