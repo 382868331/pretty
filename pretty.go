@@ -64,7 +64,7 @@ func UglyInPlace(json []byte) []byte { return ugly(json, json) }
 func ugly(dst, src []byte) []byte {
 	dst = dst[:0]
 	for i := 0; i < len(src); i++ {
-		if src[i] > ' ' {
+		if src[i] >= ' ' {
 			dst = append(dst, src[i])
 			if src[i] == '"' {
 				for i = i + 1; i < len(src); i++ {
