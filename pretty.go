@@ -480,7 +480,7 @@ func Color(src []byte, style *Style) []byte {
 	var stack []stackt
 	for i := 0; i < len(src); i++ {
 		if src[i] == '"' {
-			key := false
+			key := len(stack) > 0 && stack[len(stack)-1].key
 			if key {
 				dst = append(dst, style.Key[0]...)
 			} else {
