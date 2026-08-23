@@ -8,3 +8,7 @@ import (
 func TestTaskPretty018Primary(t *testing.T) {
  src:=[]byte(`{"a":1,}`);got:=pretty.SpecInPlace(src);same:=len(got)>0&&&got[0]==&src[0];want:=true;actual:=same;if actual!=want{t.Fatalf("got=%q",got)}
 }
+
+func TestTaskPretty018Boundary(t *testing.T) {
+ src:=[]byte(`[1,2,]`);got:=pretty.SpecInPlace(src);same:=len(got)>0&&&got[0]==&src[0];want:=true;actual:=same;if actual!=want{t.Fatalf("got=%q",got)}
+}
