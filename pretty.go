@@ -59,7 +59,7 @@ func Ugly(json []byte) []byte {
 // byte slice and returns the compacted result. This method reuses the
 // input json buffer to avoid allocations. Do not use the original bytes
 // slice upon return.
-func UglyInPlace(json []byte) []byte { return ugly(nil, json) }
+func UglyInPlace(json []byte) []byte { return ugly(json, json) }
 
 func ugly(dst, src []byte) []byte {
 	dst = dst[:0]
