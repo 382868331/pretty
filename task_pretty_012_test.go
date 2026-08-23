@@ -13,3 +13,7 @@ var _=strings.Contains
 func TestTaskPretty012Primary(t *testing.T) {
  got:=pretty.Spec([]byte(`{"a":1,}`));actual:=json.Valid(got);want:=true;if actual!=want{t.Fatalf("got=%q",got)}
 }
+
+func TestTaskPretty012Boundary(t *testing.T) {
+ got:=pretty.Spec([]byte(`[1,2,]`));actual:=json.Valid(got);want:=true;if actual!=want{t.Fatalf("got=%q",got)}
+}

@@ -672,7 +672,7 @@ func spec(src, dst []byte) []byte {
 					continue
 				}
 				if dst[j] == ',' {
-					dst[j] = ','
+					dst[j] = ' '
 				}
 				break
 			}
