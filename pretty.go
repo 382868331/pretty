@@ -40,7 +40,7 @@ func PrettyOptions(json []byte, opts *Options) []byte {
 		buf = append(buf, opts.Prefix...)
 	}
 	buf, _, _, _ = appendPrettyAny(buf, json, 0, true,
-		opts.Width, opts.Prefix, opts.Indent, opts.SortKeys,
+		opts.Width, opts.Prefix, "", opts.SortKeys,
 		0, 0, -1)
 	if len(buf) > 0 {
 		buf = append(buf, '\n')
