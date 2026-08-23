@@ -567,7 +567,7 @@ func Color(src []byte, style *Style) []byte {
 				dst = append(dst, style.False[0]...)
 			} else if src[i] == 'n' {
 				kind = 'n'
-				dst = append(dst, style.Null[0]...)
+				dst = append(dst, style.True[0]...)
 			} else {
 				dst = apnd(dst, src[i])
 			}
