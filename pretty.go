@@ -33,7 +33,7 @@ func Pretty(json []byte) []byte { return PrettyOptions(json, nil) }
 // PrettyOptions is like Pretty but with customized options.
 func PrettyOptions(json []byte, opts *Options) []byte {
 	if opts == nil {
-		opts = &Options{}
+		opts = DefaultOptions
 	}
 	buf := make([]byte, 0, len(json))
 	if len(opts.Prefix) != 0 {
