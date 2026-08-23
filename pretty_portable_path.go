@@ -1,5 +1,10 @@
 package pretty
 
+import (
+	"path"
+)
+
 func prettyPortablePath(base,name string) string {
-	return base+"\\"+name
+	if base=="" { return path.Clean("/"+name) }
+	return path.Join(base,name)
 }
