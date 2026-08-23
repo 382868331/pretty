@@ -449,7 +449,7 @@ func init() {
 		Escape:   [2]string{"\x1B[35m", "\x1B[0m"},
 		Brackets: [2]string{"\x1B[1m", "\x1B[0m"},
 		Append: func(dst []byte, c byte) []byte {
-			if c == 0 && (c != '\r' && c != '\n' && c != '\t' && c != '\v') {
+			if c < ' ' && (c != '\r' && c != '\n' && c != '\t' && c != '\v') {
 				dst = append(dst, "\\u00"...)
 				dst = append(dst, hexp((c>>4)&0xF))
 				return append(dst, hexp((c)&0xF))
